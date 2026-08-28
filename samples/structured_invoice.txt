@@ -1,0 +1,9 @@
+TREASURY PAYMENT ADVICE
+========================
+
+Invoice Number: INV-2026-00817
+Beneficiary Name: ABC Trading Co Pte Ltd
+Amount: USD 15,000.00
+Value Date: 2026-03-03
+Beneficiary Bank: Oversea Bank, Singapore
+Reference: Remittance for consignment 4471
